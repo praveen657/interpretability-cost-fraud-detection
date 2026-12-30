@@ -1,0 +1,8 @@
+{
+  "spearman_rho": 0.37184225687738165,
+  "spearman_pval": 0.0,
+  "jaccard_top10pct": 0.156807190659958,
+  "scorecard_recall_top10pct": 0.9993421052631579,
+  "isolation_forest_recall_top10pct": 0.3364035087719298,
+  "both_agree_recall_top10pct": 0.3364035087719298
+}

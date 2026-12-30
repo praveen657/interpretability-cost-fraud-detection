@@ -1,0 +1,11 @@
+field,type,information_value
+type,categorical,5.071708278534164
+errorBalanceOrig,numeric,4.973576995748259
+newbalanceOrig,numeric,1.900512421424096
+oldbalanceOrg,numeric,1.8830991689541796
+amount,numeric,1.1984558131422012
+errorBalanceDest,numeric,0.7400987489640859
+step,numeric,0.30618406195976544
+oldbalanceDest,numeric,0.2727905847756473
+newbalanceDest,numeric,0.07081719881670111
+isFlaggedFraud,categorical,0.006677815475070617

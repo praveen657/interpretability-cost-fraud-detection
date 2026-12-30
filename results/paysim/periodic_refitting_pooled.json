@@ -1,0 +1,8 @@
+{
+  "scorecard_static_pooled_pr_auc": 0.9411380980339277,
+  "scorecard_periodic_pooled_pr_auc": 0.946034159161732,
+  "isolation_forest_static_pooled_pr_auc": 0.034465602323871865,
+  "isolation_forest_periodic_pooled_pr_auc": 0.036461160464870385,
+  "n_pooled_txns": 400000,
+  "n_pooled_fraud": 5415
+}

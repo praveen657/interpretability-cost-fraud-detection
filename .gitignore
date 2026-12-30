@@ -1,0 +1,5 @@
+data/*
+!data/README.md
+results/*/test_set_scores.csv
+__pycache__/
+.DS_Store

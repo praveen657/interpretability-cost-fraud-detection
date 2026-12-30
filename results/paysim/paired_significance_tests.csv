@@ -1,0 +1,13 @@
+metric,model_a,model_b,point_diff_a_minus_b,ci_low_2.5pct,ci_high_97.5pct,significant_at_0.05,bootstrap_p_value
+pr_auc,A_scorecard,B_gradient_boosting,-0.046938561351532404,-0.05111849007790848,-0.04273546142879603,True,0.0
+pr_auc,A_scorecard,C_isolation_forest,0.9003864632353554,0.895821977439119,0.9046610332453842,True,0.0
+pr_auc,B_gradient_boosting,C_isolation_forest,0.9473250245868878,0.9443844428217567,0.9497885985813753,True,0.0
+recall_at_top1pct,A_scorecard,B_gradient_boosting,-0.001315789473684159,-0.0024207746478872583,-0.0004314040589228768,True,0.008
+recall_at_top1pct,A_scorecard,C_isolation_forest,0.49100877192982456,0.47618000639211033,0.5069732681975943,True,0.0
+recall_at_top1pct,B_gradient_boosting,C_isolation_forest,0.4923245614035087,0.47734446428721083,0.508079448898451,True,0.0
+recall_at_top5pct,A_scorecard,B_gradient_boosting,-0.007236842105263208,-0.013428820035237992,-0.005079449235173478,True,0.0
+recall_at_top5pct,A_scorecard,C_isolation_forest,0.8057017543859648,0.7922237787137549,0.8160884969503001,True,0.0
+recall_at_top5pct,B_gradient_boosting,C_isolation_forest,0.8129385964912281,0.8011694923252988,0.8239605852761224,True,0.0
+recall_at_top10pct,A_scorecard,B_gradient_boosting,-0.0006578947368420796,-0.0015184876491441373,0.0,False,0.102
+recall_at_top10pct,A_scorecard,C_isolation_forest,0.6629385964912281,0.6484967309642949,0.6758954809736357,True,0.0
+recall_at_top10pct,B_gradient_boosting,C_isolation_forest,0.6635964912280702,0.6491714088296235,0.6764260568258854,True,0.0

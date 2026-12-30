@@ -1,0 +1,16 @@
+admin_cost_usd,top_k,total_cost_usd,model
+2.0,0.1,18462.92,A_woe_scorecard
+5.0,0.1,44094.92,A_woe_scorecard
+10.0,0.1,86814.92,A_woe_scorecard
+25.0,0.1,214974.92,A_woe_scorecard
+50.0,0.1,428574.92,A_woe_scorecard
+2.0,0.1,17451.28,B_gradient_boosting
+5.0,0.1,43083.28,B_gradient_boosting
+10.0,0.1,85803.28,B_gradient_boosting
+25.0,0.1,213963.28,B_gradient_boosting
+50.0,0.1,427563.28,B_gradient_boosting
+2.0,0.1,18482.25,C_isolation_forest
+5.0,0.1,44114.25,C_isolation_forest
+10.0,0.1,86834.25,C_isolation_forest
+25.0,0.1,214994.25,C_isolation_forest
+50.0,0.1,428594.25,C_isolation_forest
