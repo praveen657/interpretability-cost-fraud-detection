@@ -3,7 +3,7 @@ message: "If you use this code, please cite the paper."
 title: "The Cost of Interpretability in Fraud Detection: replication package"
 authors:
   - family-names: Nair
-    given-names: Praveen
+    given-names: Praveen R.
 license: MIT
 repository-code: "https://github.com/praveen657/interpretability-cost-fraud-detection"
 preferred-citation:
@@ -11,5 +11,5 @@ preferred-citation:
   title: "The Cost of Interpretability in Fraud Detection: A Two-Dataset Scorecard Study Against Black-Box and Unsupervised Baselines"
   authors:
     - family-names: Nair
-      given-names: Praveen
+      given-names: Praveen R.
   year: 2026

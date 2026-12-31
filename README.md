@@ -1,6 +1,6 @@
 # The Cost of Interpretability in Fraud Detection: replication package
 
-Code for Nair, P. (2026), *The Cost of Interpretability in Fraud Detection: A Two-Dataset Scorecard Study Against Black-Box and Unsupervised Baselines*.
+Code for Nair, P. R. (2026), *The Cost of Interpretability in Fraud Detection: A Two-Dataset Scorecard Study Against Black-Box and Unsupervised Baselines*.
 
 ## Overview
 
